@@ -6,3 +6,6 @@ Thumbs.db
 *.zip
 dist/
 .env
+
+publish_github.py
+create_release.py
